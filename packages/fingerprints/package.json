@@ -23,7 +23,7 @@
     "esbuild": "^0.28.2",
     "oxc-minify": "^0.157.0",
     "oxc-parser": "^0.157.0",
-    "terser": "^5.51.2",
+    "terser": "^5.51.3",
     "xxhash-wasm": "^1.1.0"
   }
 }
